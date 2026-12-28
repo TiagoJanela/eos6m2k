@@ -47,7 +47,8 @@
       "source_key": "column Akkermansia muciniphila (NT5021); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "bacteroides_caccae_nt5050",
@@ -65,7 +66,8 @@
       "source_key": "column Bacteroides caccae (NT5050); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "bacteroides_fragilis_et_nt5033",
@@ -83,7 +85,8 @@
       "source_key": "column Bacteroides fragilis (ET) (NT5033); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "bacteroides_fragilis_nt_nt5003",
@@ -101,7 +104,8 @@
       "source_key": "column Bacteroides fragilis (NT) (NT5003); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "bacteroides_ovatus_nt5054",
@@ -119,7 +123,8 @@
       "source_key": "column Bacteroides ovatus (NT5054); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "bacteroides_thetaiotaomicron_nt5004",
@@ -137,7 +142,8 @@
       "source_key": "column Bacteroides thetaiotaomicron (NT5004); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "bacteroides_uniformis_nt5002",
@@ -155,7 +161,8 @@
       "source_key": "column Bacteroides uniformis (NT5002); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "bacteroides_vulgatus_nt5001",
@@ -173,7 +180,8 @@
       "source_key": "column Bacteroides vulgatus (NT5001); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "bacteroides_xylanisolvens_nt5064",
@@ -191,7 +199,8 @@
       "source_key": "column Bacteroides xylanisolvens (NT5064); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "bifidobacterium_adolescentis_nt5022",
@@ -209,7 +218,8 @@
       "source_key": "column Bifidobacterium adolescentis (NT5022); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "bifidobacterium_longum_nt5028",
@@ -227,7 +237,8 @@
       "source_key": "column Bifidobacterium longum (NT5028); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "bilophila_wadsworthia_nt5036",
@@ -245,7 +256,8 @@
       "source_key": "column Bilophila wadsworthia (NT5036); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "blautia_obeum_nt5069",
@@ -263,7 +275,8 @@
       "source_key": "column Blautia obeum (NT5069); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "clostridium_bolteae_nt5026",
@@ -281,7 +294,8 @@
       "source_key": "column Clostridium bolteae (NT5026); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "clostridium_difficile_nt5083",
@@ -299,7 +313,8 @@
       "source_key": "column Clostridium difficile (NT5083); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "clostridium_perfringens_nt5032",
@@ -317,7 +332,8 @@
       "source_key": "column Clostridium perfringens (NT5032); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "clostridium_ramosum_nt5006",
@@ -335,7 +351,8 @@
       "source_key": "column Clostridium ramosum (NT5006); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "clostridium_saccharolyticum_nt5037",
@@ -353,7 +370,8 @@
       "source_key": "column Clostridium saccharolyticum (NT5037); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "collinsella_aerofaciens_nt5073",
@@ -371,7 +389,8 @@
       "source_key": "column Collinsella aerofaciens (NT5073); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "coprococcus_comes_nt5048",
@@ -389,7 +408,8 @@
       "source_key": "column Coprococcus comes (NT5048); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "dorea_formicigenerans_nt5076",
@@ -407,7 +427,8 @@
       "source_key": "column Dorea formicigenerans (NT5076); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "eggerthella_lenta_nt5024",
@@ -425,7 +446,8 @@
       "source_key": "column Eggerthella lenta (NT5024); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "escherichia_coli_ed1a_nt5078",
@@ -443,7 +465,8 @@
       "source_key": "column Escherichia coli ED1a (NT5078); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "escherichia_coli_iai1_nt5077",
@@ -461,7 +484,8 @@
       "source_key": "column Escherichia coli IAI1 (NT5077); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "eubacterium_eligens_nt5075",
@@ -479,7 +503,8 @@
       "source_key": "column Eubacterium eligens (NT5075); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "eubacterium_rectale_nt5009",
@@ -497,7 +522,8 @@
       "source_key": "column Eubacterium rectale (NT5009); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "fusobacterium_nucleatum_nt5025",
@@ -515,7 +541,8 @@
       "source_key": "column Fusobacterium nucleatum (NT5025); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "lactobacillus_paracasei_nt5042",
@@ -533,7 +560,8 @@
       "source_key": "column Lactobacillus paracasei (NT5042); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "odoribacter_splanchnicus_nt5081",
@@ -551,7 +579,8 @@
       "source_key": "column Odoribacter splanchnicus (NT5081); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "parabacteroides_distasonis_nt5074",
@@ -569,7 +598,8 @@
       "source_key": "column Parabacteroides distasonis (NT5074); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "parabacteroides_merdae_nt5071",
@@ -587,7 +617,8 @@
       "source_key": "column Parabacteroides merdae (NT5071); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "prevotella_copri_nt5019",
@@ -605,7 +636,8 @@
       "source_key": "column Prevotella copri (NT5019); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "roseburia_hominis_nt5079",
@@ -623,7 +655,8 @@
       "source_key": "column Roseburia hominis (NT5079); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "roseburia_intestinalis_nt5011",
@@ -641,7 +674,8 @@
       "source_key": "column Roseburia intestinalis (NT5011); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "ruminococcus_bromii_nt5045",
@@ -659,7 +693,8 @@
       "source_key": "column Ruminococcus bromii (NT5045); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "ruminococcus_gnavus_nt5046",
@@ -677,7 +712,8 @@
       "source_key": "column Ruminococcus gnavus (NT5046); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "ruminococcus_torques_nt5047",
@@ -695,7 +731,8 @@
       "source_key": "column Ruminococcus torques (NT5047); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "streptococcus_parasanguinis_nt5072",
@@ -713,7 +750,8 @@
       "source_key": "column Streptococcus parasanguinis (NT5072); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "streptococcus_salivarius_nt5038",
@@ -731,7 +769,8 @@
       "source_key": "column Streptococcus salivarius (NT5038); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     },
     {
       "name": "veillonella_parvula_nt5017",
@@ -749,34 +788,13 @@
       "source_key": "column Veillonella parvula (NT5017); SMILES from column rdkit_canonical_smile of prestwick_library_screened.tsv.gz by prestwick_ID",
       "dataset_url": "https://doi.org/10.1038/nature25979",
       "data_license": "NOASSERTION",
-      "data_license_basis": "unrecorded"
+      "data_license_basis": "unrecorded",
+      "note": "Descriptors: MolE (eos4ex3)."
     }
   ],
   "migration": {
     "from": "October 2026 collection record (README and tables)",
     "collected": "October 2026",
     "converted": "2026-12-24"
-  },
-  "libraries": [
-    {
-      "name": "pubchem-100k-mole",
-      "status": "pointer",
-      "dataset_role": "self-supervised-pretraining",
-      "dataset": "100,000 molecules drawn at random from ChemBERTa's set of 10 million PubChem molecules",
-      "n_compounds": 100000,
-      "label_type": "none",
-      "reason_code": "public_dataset",
-      "reason": "Public file of 4.6 MB; the record of eos4ex3 stores it.",
-      "dataset_url": "https://github.com/rolayoalarcon/MolE/blob/f01b5321c41a230cf1046371ffd6f9f9631c51ea/data/pubchem_data/pubchem_100k_random.txt",
-      "copied_from": "eos4ex3",
-      "data_license": "NOASSERTION",
-      "data_license_basis": "database-terms",
-      "evidence": "config.yaml in this model's checkpoints names this file",
-      "confidence": "high",
-      "note": "MolE turns each molecule into the features the model uses. 90% of the molecules trained it.",
-      "label_origin": "none",
-      "training_subset": "none",
-      "data_match": "none"
-    }
-  ]
+  }
 }
